@@ -1,6 +1,7 @@
 ## Welcome to the hiace wiki!
 
-https://hiace-50544.web.app/
+https://hiace-50544.web.app/   
+バグ・要望はここから[Issue](https://github.com/tsrkzy/hiace/issues)建てるか(要Github Account)ルーム内のバグ・要望ウィンドウへ
 
 # 対応環境
 
