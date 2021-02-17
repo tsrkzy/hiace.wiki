@@ -6,7 +6,7 @@ https://hiace-50544.web.app/
 # 対応環境
 
 Chrome(Windows, Mac)
-スマホは **非対応** 。今後もx
+スマホは **非対応** 。今後も対応しない。
 
 # 使い方
 
